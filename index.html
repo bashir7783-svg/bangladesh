@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Centered Navbar</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+}
+
+
+header{
+    background:#1A0B2E;
+    padding:20px 40px;
+    display:flex;
+    align-items:center;
+    position:relative;
+}
+
+
+header h1{
+    font-size:35px;
+    margin:0;
+}
+
+.tech{ color:white; }
+.wave{ color:#FB09B4; }
+
+
+nav{
+    position:absolute;
+    left:50%;
+    transform:translateX(-50%);
+    display:flex;
+    gap:30px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+}
+
+nav a:hover{
+    color:#FB09B4;
+}
+
+
+.header-btn{
+    margin-left:auto;
+}
+
+.header-btn button{
+    background:#FB09B4;
+    color:white;
+    border:none;
+    padding:10px 22px;
+    font-size:16px;
+    border-radius:1000px;
+    cursor:pointer;
+}
+
+.header-btn button:hover{
+    background:#FB09B4;
+}
+.banner img{width:100%;
+height:350px;
+}
+header::after{
+    content:"";
+    position:absolute;
+    bottom:0;
+    left:0;
+    width:100%;
+    height:0.2px;     
+    background:pink; 
+}
+
+
+.podcast{
+    padding:80px 60px;
+    text-align:center;
+    color:white;
+    background: linear-gradient(180deg, #1a0b2e, #0b0620);
+}
+
+.podcast h2{
+    font-size:36px;
+    margin-bottom:20px;
+}
+
+.desc{
+    max-width:900px;
+    margin:0 auto 15px;
+    color:#bfb8d9;
+    line-height:1.6;
+    font-size:12px;
+}
+
+hr{
+    width:80%;
+    margin:40px auto;
+    border:0;
+    border-top:1px solid rgba(255,255,255,0.15);
+}
+
+.stats{
+    display:flex;
+    justify-content:space-around;
+    flex-wrap:wrap;
+}
+
+.stats div{
+    margin:20px;
+}
+
+.stats h3{
+    color:#00ffb3;
+    font-size:28px;
+    margin:0;
+}
+
+.stats span{
+    display:block;
+    margin-top:8px;
+    font-size:12px;
+    color:#bfb8d9;
+    letter-spacing:1px;
+}
+.title
+{text-align:center;
+font-size:24px;
+font-weight:bold;
+}
+.card-1{
+    width:280px;
+    height:350px;
+    background:#1A0B2E;
+    border-radius:15px;
+    color:white;
+    margin:20px;
+    display:inline-block;
+}
+.card img{text-align:center;}
+
+.card p{font-size:12px;}
+
+.card-2{
+    width:700px;
+    height:150px;
+    background:#1A0B2E;
+    border-radius:15px;
+    color:white;
+    margin:20px;
+    display:inline-block;
+}
+.card img{text-align:center;}
+
+.card p{font-size:12px;}
+
+.card-3{
+    width:700px;
+    height:150px;
+    background:#1A0B2E;
+    border-radius:15px;
+    color:white;
+    margin:20px;
+    display:inline-block;
+}
+.card img{text-align:center;}
+
+.card p{font-size:12px;}
+
+.card-4{
+    width:700px;
+    height:150px;
+    background:#1A0B2E;
+    border-radius:15px;
+    color:white;
+    margin:20px;
+    display:inline-block;
+}
+.card img{text-align:center;}
+
+.card p{font-size:12px;}
+
+.card-5{
+    width:120px;
+    height:120px;
+    background:#1A0B2E;
+    border-radius:15px;
+    color:white;
+    margin:20px;
+    display:inline-block;
+}
+.card img{text-align:center;}
+
+.card p{font-size:12px;}
+
+</style>
+</head>
+
+<body>
+   
+
+<header>
+   
+    <h1>
+        <span class="tech">Tech</span><span class="wave">Wave</span>
+    </h1>
+
+    <nav>
+        <a href="#">About</a>
+        <a href="#">Episodes</a>
+        <a href="#">Host</a>
+    </nav>
+
+    <div class="header-btn">
+        <button>Subscribe</button>
+    </div>
+</header>
+<div class="banner">
+    <img src="images/banner.png" alt="">
+</div>
+
+<div class="img-logo">
+    
+
+   
+
+<section class="podcast">
+    <h2>About The Podcast</h2>
+
+    <p class="desc">
+        TechWave is your go-to podcast for staying ahead in the fast-paced world of technology.
+        We break down complex topics into digestible insights, explore product-led strategies
+        that actually work, and share stories of personal growth from industry leaders.
+    </p>
+
+    <p class="desc">
+        Join thousands of young professionals and tech enthusiasts who start their day with TechWave.
+    </p>
+
+    <hr>
+
+    <div class="stats">
+        <div>
+            <h3>150K+</h3>
+            <span>MONTHLY LISTENERS</span>
+        </div>
+        <div>
+            <h3>200+</h3>
+            <span>EPISODES PUBLISHED</span>
+        </div>
+        <div>
+            <h3>4.9★</h3>
+            <span>AVERAGE RATING</span>
+        </div>
+        <div>
+            <h3>50+</h3>
+            <span>INDUSTRY EXPERTS</span>
+        </div>
+    </div>
+</section>
+
+</div>
+
+<div class="title">
+    <p>Why Choose TechWave</p>
+</div>
+
+<div class="card-1">
+    <img src="images/headphones-01.png" alt="">
+    <h1>Premium Audio Quality</h1>
+    <p>Experience crystal-clear sound with professional-grade recording equipment and expert audio
+        engineering.Every episode is mastered for optional listening across all devices and platforms.
+    </p>
+</div>
+<div class="card-2">
+    <img src="images/phone-01.png" alt="">
+    <h1>Mobile Friendly</h1>
+    <p>Experience crystal-clear sound with professional-grade recording equipment and expert audio
+        engineering.Every episode is mastered for optional listening across all devices and platforms.
+    </p>
+</div>
+<div class="card-3">
+    <img src="images/globe-05 (1).png" alt="">
+    <h1>Global Community</h1>
+    <p>Experience crystal-clear sound with professional-grade recording equipment and expert audio
+        engineering.Every episode is mastered for optional listening across all devices and platforms.
+    </p>
+</div>
+<div class="card-4">
+    <img src="images/Icon (Stroke).png" alt="">
+    <h1>Exclusive Interviews</h1>
+    <p>Experience crystal-clear sound with professional-grade recording equipment and expert audio
+        engineering.Every episode is mastered for optional listening across all devices and platforms.
+    </p>
+</div>
+<div class="card-5">
+    <img src="images/book-open-01.png" alt="">
+    <h1>Rich Resources</h1>
+    <p>Experience crystal-clear sound with professional-grade recording equipment and expert audio
+        engineering.Every episode is mastered for optional listening across all devices and platforms.
+    </p>
+</div>
+
+</section>
+
+
+
+
+</body>
+</html>
